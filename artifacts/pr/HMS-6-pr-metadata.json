@@ -10,7 +10,7 @@
     "repository": "SDLC-HMS-Capstone",
     "base_branch": "main",
     "source_branch": "feature/HMS-6",
-    "pr_url": null,
+    "pr_url": "https://github.com/madhavi638/SDLC-HMS-Capstone/pull/new/feature/HMS-6",
     "pr_number": null
   },
   "pr_title": "HMS-6: Appointment management lifecycle, conflict checks, and notification pipeline",
@@ -45,9 +45,9 @@
   ],
   "blockers": [],
   "git_status": {
-    "repository_initialized": false,
-    "feature_branch_created": false,
-    "remote_pushed": false,
+    "repository_initialized": true,
+    "feature_branch_created": true,
+    "remote_pushed": true,
     "pr_created": false
   }
 }

@@ -132,13 +132,12 @@ gh pr create `
 ```
 
 ## 8. PR Creation Execution Result
-- Result: BLOCKED
-- Reason: Current workspace is not recognized as a git repository, so live branch/PR creation cannot be executed from this environment.
-- Required remediation before actual PR creation:
-  1. Initialize or open the correct git repository workspace.
-  2. Ensure source branch exists and changes are committed.
-  3. Re-run PR phase to generate live GitHub PR URL.
+- Result: PARTIALLY_COMPLETED
+- Details:
+  1. Git repository initialized in workspace.
+  2. Branch feature/HMS-6 created and pushed to origin.
+  3. GitHub PR creation CLI (`gh`) is not installed in this environment, so automatic PR creation could not be executed.
 
 ## 9. GitHub PR Confirmation
-- PR URL: NOT_AVAILABLE
-- Confirmation Status: NOT_CREATED
+- PR URL: https://github.com/madhavi638/SDLC-HMS-Capstone/pull/new/feature/HMS-6
+- Confirmation Status: READY_TO_CREATE
