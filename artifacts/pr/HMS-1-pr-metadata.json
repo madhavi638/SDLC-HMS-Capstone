@@ -1,0 +1,47 @@
+{
+  "ticket_id": "HMS-1",
+  "phase": "phase_9_pull_request",
+  "agent": "SDLC PR Agent",
+  "generated_at": "2026-07-17",
+  "pr_status": "READY_FOR_SUBMISSION",
+  "review_readiness": "READY_WITH_WARNINGS",
+  "github": {
+    "owner": "madhavi638",
+    "repository": "SDLC-HMS-Capstone",
+    "base_branch": "main",
+    "source_branch": "feature/HMS-1",
+    "pr_url": null,
+    "pr_number": null
+  },
+  "pr_title": "HMS-1: Patient management baseline with SDLC governance artifacts",
+  "labels": ["enhancement", "feature", "backend", "database", "testing", "documentation"],
+  "artifact_validation": {
+    "requirements": { "path": "artifacts/requirements/HMS-1-problem-spec.md", "present": true },
+    "architecture": { "path": "artifacts/architecture/HMS-1-design-spec.md", "present": true },
+    "adr": { "path": "artifacts/architecture/adr/HMS-1-ADR-001.md", "present": true },
+    "database": { "path": "artifacts/database/HMS-1-database-design.md", "present": true },
+    "design_review": { "path": "artifacts/review/HMS-1-design-review.md", "present": true },
+    "impl_manifest": { "path": "artifacts/implementation/HMS-1-impl-manifest.md", "present": true },
+    "execution_report": { "path": "artifacts/implementation/HMS-1-execution-report.md", "present": true },
+    "code_review": { "path": "artifacts/review/HMS-1-code-review.md", "present": true },
+    "verification": { "path": "artifacts/verification/HMS-1-verification-report.md", "present": true },
+    "simplification": { "path": "artifacts/final/HMS-1-simplification-report.md", "present": true }
+  },
+  "test_files": [
+    "tests/test_patient_service.py",
+    "tests/test_authorization.py",
+    "tests/test_integration_router_security.py"
+  ],
+  "warnings": [
+    "Test execution output transcripts not embedded in governance reports",
+    "Performance/SLO verification deferred",
+    "No end-to-end frontend-to-backend runtime test yet"
+  ],
+  "blockers": [],
+  "git_status": {
+    "repository_initialized": false,
+    "feature_branch_created": false,
+    "remote_pushed": false,
+    "pr_created": false
+  }
+}

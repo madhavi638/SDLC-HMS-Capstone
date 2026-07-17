@@ -1,0 +1,53 @@
+{
+  "ticket_id": "HMS-6",
+  "phase": "phase_9_pull_request",
+  "agent": "SDLC PR Agent",
+  "generated_at": "2026-07-17",
+  "pr_status": "READY_FOR_SUBMISSION",
+  "review_readiness": "READY_WITH_WARNINGS",
+  "github": {
+    "owner": "madhavi638",
+    "repository": "SDLC-HMS-Capstone",
+    "base_branch": "main",
+    "source_branch": "feature/HMS-6",
+    "pr_url": null,
+    "pr_number": null
+  },
+  "pr_title": "HMS-6: Appointment management lifecycle, conflict checks, and notification pipeline",
+  "labels": [
+    "enhancement",
+    "feature",
+    "backend",
+    "database",
+    "testing",
+    "documentation"
+  ],
+  "artifact_validation": {
+    "requirements": { "path": "artifacts/requirements/HMS-6-problem-spec.md", "present": true },
+    "architecture": { "path": "artifacts/architecture/HMS-6-design-spec.md", "present": true },
+    "adr": { "path": "artifacts/architecture/adr/HMS-6-ADR-001.md", "present": true },
+    "database": { "path": "artifacts/database/HMS-6-database-design.md", "present": true },
+    "design_review": { "path": "artifacts/review/HMS-6-design-review.md", "present": true },
+    "impl_manifest": { "path": "artifacts/implementation/HMS-6-impl-manifest.md", "present": true },
+    "execution_report": { "path": "artifacts/implementation/HMS-6-execution-report.md", "present": true },
+    "code_review": { "path": "artifacts/review/HMS-6-code-review.md", "present": true },
+    "verification": { "path": "artifacts/verification/HMS-6-verification-report.md", "present": true }
+  },
+  "test_files": [
+    "tests/test_appointment_service.py",
+    "tests/test_appointment_router_security.py"
+  ],
+  "warnings": [
+    "Conflict check and write are non-atomic in current in-memory implementation",
+    "Service-level authorization boundary not enforced outside router",
+    "Room-conflict and invalid-transition negative integration evidence is incomplete",
+    "Performance/SLO verification evidence is deferred"
+  ],
+  "blockers": [],
+  "git_status": {
+    "repository_initialized": false,
+    "feature_branch_created": false,
+    "remote_pushed": false,
+    "pr_created": false
+  }
+}

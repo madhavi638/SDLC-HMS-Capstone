@@ -1,0 +1,16 @@
+{
+  "ticket_id": "HMS-6",
+  "version": "1.0",
+  "role_matrix": {
+    "appointment_write_roles": [
+      "Admin",
+      "Receptionist"
+    ],
+    "appointment_read_roles": [
+      "Admin",
+      "Receptionist",
+      "Doctor",
+      "Patient"
+    ]
+  }
+}

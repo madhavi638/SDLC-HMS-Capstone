@@ -1,0 +1,16 @@
+{
+  "ticket_id": "HMS-1",
+  "role_matrix": {
+    "patient_write_roles": ["Admin", "RegistrationStaff"],
+    "patient_read_roles": ["Admin", "RegistrationStaff", "Doctor"]
+  },
+  "immutable_patient_fields": ["patient_id", "created_at", "date_of_birth"],
+  "audit": {
+    "retention_days": 365,
+    "archive_strategy": "TBD"
+  },
+  "performance_slo": {
+    "get_patient_p95_ms": 300,
+    "baseline_concurrent_users": 50
+  }
+}
